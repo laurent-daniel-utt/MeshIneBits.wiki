@@ -19,7 +19,7 @@ Bit2D | A flat geometry to fill the slice.
 Bit3D | A set of Bit2D to fill the layer.
 Cut paths | Where to cut the bit's unneccessary part.
 Irregular bit | A bit which does not have enough surface area for the lift point, therefore will not be produceable.
-Layer | A group of slices. A layer may have more than one slice, but has only **one** slice as its 2D representation.
+Layer | A group of slices. A layer may have more than one slice, but has only **one** slice as its 2D representation and also as its base to build up its 3D geometry.
 Lift point | A circle where the suction cup will pick up the bit.
 Model | A STL(StereoLithography) file imported.
 Optimize | Same as resolve. 
