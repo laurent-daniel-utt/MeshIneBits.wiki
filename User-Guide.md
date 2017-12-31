@@ -70,7 +70,7 @@ Options of paving. As soon as the model is sliced, we can pave bits into it. You
 * _Pattern_: choose a pattern.
     * ~~External pattern can be loaded via _More_~~(not yet implemented)
     * Hovering mouse over chosen pattern's name to get an idea about what it is and how to use it.
-    * Consult the [Patterns List](/patterns-list.md) to get the details.
+    * Consult the [Patterns page](/patterns.md) to get the details.
 * _Template options_: Configuring parameters of that pattern.
     * Each pattern will have its own set of parameters.
     * You can save or load your prefered configuration via: ![Main Menu](/images/bars.png) > _Load/Save pattern configuration_.
