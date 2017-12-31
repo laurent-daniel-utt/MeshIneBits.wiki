@@ -1,6 +1,6 @@
 # Tutorial
 
-This is an example showing how to use MeshIneBits. All other informations are in [User Guide](../User-Guide).
+This is an example showing how to use MeshIneBits. All other informations are in [User Guide](User-Guide).
 
 There are basically 5 steps which you can realise with a 3D model (.stl) in MeshIneBits:
 
