@@ -18,7 +18,7 @@ There are basically 5 steps which you can realise with a 3D model (.stl) in Mesh
 
 ## Import
 
-![](../images/bars.png) > _![](../images/file-o.png) Open_ > Choose the sample file that you've downloaded > _OK_
+![](images/bars.png) > _![](../images/file-o.png) Open_ > Choose the sample file that you've downloaded > _OK_
 
 ![Tutorial Import](../images/tutorial-import.png)
 
