@@ -13,7 +13,7 @@ In order to launch MeshIneBits, please double-click the file **MeshIneBits.jar**
 
 ## Terminology
 Term | Meaning in MeshIneBits
-- | -
+--- | ---
 Bit | A unit to build the model. Currently, it is a parallelipiped.
 Bit2D | A flat geometry to fill the slice. 
 Bit3D | A set of Bit2D to fill the layer.
