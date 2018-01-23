@@ -25,7 +25,7 @@ Model | A STL(StereoLithography) file imported.
 Optimize | Same as resolve. 
 Pave | Fill the bit into the slice, following the pattern.
 Pattern | The law that will be followed to spacially assemble the bits in ordre to fill a layerand consequently the algorithm to do so.
-Resolve | Eliminate the irregular bit by using a strategy consisiting in replacing it or an other with either a half or a quart of bit, and/or reorganizing the surrounding ones.
+Resolve | Eliminate the irregular bit by using a strategy consisiting in replacing it or an other with either a half or a quarter of bit, and/or reorganizing the surrounding ones.
 Slice | The 2D projection of model onto a horizontal plane at an altitude.
 Suction cup diameter | Diameter of lift point.
 Template | the template is actually a file where we would record a Patern. It is in our intention a crude way to make MeshIneBits modular with a "kind of" rustic plug-in system.
