@@ -14,21 +14,21 @@ In order to launch MeshIneBits, please double-click the file **MeshIneBits.jar**
 ## Terminology
 Term | Meaning in MeshIneBits
 --- | ---
-Bit | A unit to build the model. Currently, it is a parallelipiped.
+Bit | A unit to build the model. Currently, it is a parallelepiped.
 Bit2D | A flat geometry to fill the slice. 
 Bit3D | A set of Bit2D to fill the layer.
-Cut paths | Where to cut the bit's unneccessary part.
-Irregular bit | A bit which does not have enough surface area for the lift point, therefore will not be produceable.
-Layer | A group of slices. A layer may have more than one slice, but has only **one** slice as its 2D representation and also as its base to build up its 3D geometry.
+Cut paths | A path to follow in order to cut  away the bit's unneccessary part.
+Irregular bit | A bit which does not have enough surface area for the lift point, therefore will not be produceable since not moveable.
+Layer | A group of slices. A layer may have more than one slice, but has only **one** slice as its 2D representation and also as it is used as a base to build up its 3D geometry.
 Lift point | A circle where the suction cup will pick up the bit.
 Model | A STL(StereoLithography) file imported.
 Optimize | Same as resolve. 
 Pave | Fill the bit into the slice, following the pattern.
-Pattern | The algorithm of filling the bits.
-Resolve | Eliminate the irregular bit by replacing its with a half or a quart of bit, also reorganizing the surrounding ones.
+Pattern | The law that will be followed to spacially assemble the bits in ordre to fill a layerand consequently the algorithm to do so.
+Resolve | Eliminate the irregular bit by using a strategy consisiting in replacing it or an other with either a half or a quart of bit, and/or reorganizing the surrounding ones.
 Slice | The 2D projection of model onto a horizontal plane at an altitude.
 Suction cup diameter | Diameter of lift point.
-Template | Same as Pattern.
+Template | the template is actually a file where we would record a Patern. It is in our intention a crude way to make MeshIneBits modular with a "kind of" rustic plug-in system.
 
 ## Interface
 
