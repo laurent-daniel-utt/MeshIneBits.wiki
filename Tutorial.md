@@ -64,6 +64,7 @@ Let's move to the last tab, **Review**, which was disabled before the pavement o
 Here is our result. We could skip straight to **Export**, but usually, we should filter out all unproduceable bits - or rather **irregular bits**.
 
 ### Resolve irregular bits
+To be moveable, a bit should be big enough to be taken by the suction cap of the printing machinery. The system check at each nea manoeuver that a suction cap can be apply to bit surface by tring to apply a lift point to the bit. The lift point actually materialize minimum needed surface for the suction cap to work properly. Irregular bits are those that do not present a sufficent surface to find a lift point.
 
 Toggle on _Show irregular bits_. Irregular bits will be colored in red.
 
@@ -81,7 +82,7 @@ _Improved Brick Pattern_ is one of them, although not 100% working. Try it with 
 
 ### Manual resolution
 
-**How to move a bit**: Click on a bit. Its surround will change into blue and have 4 arrows permitting push it in 4 corresponding directions by a predefined distance (usually, a half of width or length).
+**How to move a bit**: Click on a bit. Its surround will change into blue and have 4 arrows allowing it to be moved toward 4 corresponding directions by a predefined distance (usually, a half of width or length).
 
 **How to replace a bit**: Click on a bit. Choose the transformation you want to apply from the buttons under **Review** tab.
 
