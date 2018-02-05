@@ -22,9 +22,9 @@ Using MeshIneBits in order to create a paving list from an 3D model (.stl) is a 
 
 ![Tutorial Import](images/tutorial-import.png)
 
-For a moment, MeshIneBits only accepts **STL files** as 3D models.
+So far, MeshIneBits only accepts **STL files** as 3D models.
 
-Once a valid file is imported (the status bar indicates _Ready to slice Blob.stl_), the button _![](images/gears.png) Slice model_ will be available for the next step.
+Once valid files will be imported (the status bar indicates _Ready to slice Blob.stl_), the button _![](images/gears.png) Slice model_ will be available for the next step.
 
 ## Slice
 
@@ -46,7 +46,7 @@ Look at the _Pattern_ option. In this tutorial, please choose _Improved Brick Pa
 
 ![Tutorial Pave](images/tutorial-pave.png)
 
-The _Pattern parameters_ will change in accord of the chosen pattern. You can explore their details in [Pattern List](Patterns), or get an overall idea by hovering your mouse over their names.
+The _Pattern parameters_ vary according to chosen pattern. You can explore their details in [Pattern List](Patterns), or get an overall idea by hovering your mouse over their names.
 
 For simplicity, let's keep them as default values.
 
@@ -76,7 +76,7 @@ The resolution process is all about moving bits around, replacing them and/or th
 
 ### Automated resolution
 
-Some patterns implement its own algorithm of optimizing, which will try to resolve bits automatically.
+Some patterns implement their own optimisation algorithm , which will try to resolve bits automatically.
 
 _Improved Brick Pattern_ is one of them, although not 100% working. Try it with _Auto-optimize this layer_ (for the current layer) or _Auto-optimize the generated part_ (for the whole object).
 
