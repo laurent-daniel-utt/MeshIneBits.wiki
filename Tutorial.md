@@ -66,7 +66,7 @@ Let's move to the last tab, **Review**, which was disabled before the pavement o
 Here is our result. We could skip straight to **Export**, but usually, we should filter out all unproduceable bits - or rather **irregular bits**.
 
 ### Resolve irregular bits
-To be moveable, a bit should be big enough to be taken by the suction cap of the printing machinery. The system check at each nea manoeuver that a suction cap can be apply to bit surface by tring to apply a lift point to the bit. The lift point actually materialize minimum needed surface for the suction cap to work properly. Irregular bits are those that do not present a sufficent surface to find a lift point.
+To be moveable, a bit should be big enough to be taken by the suction cap of the printing machinery. The system checks that a suction cap can be apply to bit surface by tring to apply a lift point to the bit. The lift point actually materialize minimum needed surface for the suction cap to work properly. Irregular bits are those that do not present a sufficent surface to fit a lift point.
 
 Toggle on _Show irregular bits_. Irregular bits will be colored in red.
 
