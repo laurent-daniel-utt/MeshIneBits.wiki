@@ -28,7 +28,7 @@ Once valid files will be imported (the status bar indicates _Ready to slice Blob
 
 ## Slice
 
-The slicing process will divide the 3D model into a pile of slices. It will use two parameters, slice height in mm and firts slice percentage which is the level of the first slice from the bottom of the model expressed in term of percentage of slice height. For instance with a slice height of 2 mm and a slice height of 50%, the firts slice will cut the object at a height of 1mm from its bottom, the net one at 3mm, and so on.
+The slicing process will divide the 3D model into a pile of slices. It will use two parameters, slice height in mm and first slice height which is the level of the first slice from the bottom of the model expressed in term of percentage of slice height. For instance with a slice height of 2 mm and a first slice height of 50%, the firts slice will cut the object at a height of 1mm from its bottom, the next one at 3mm, and so on.
 
 Click on _![](images/gears.png) Slice model_.
 
