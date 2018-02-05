@@ -70,7 +70,7 @@ To be moveable, a bit should be big enough to be taken by the suction cap of the
 
 Toggle on _Show irregular bits_. Irregular bits will be colored in red.
 
-**Note**: If _Show lift points_ is checked as well, you will see that these irregular bits do not have their own lift points in their surfaces.
+**Note**: If _Show lift points_ is checked as well, you will see that these irregular bits do not have their own lift points at their surfaces.
 
 The resolution process is all about moving bits around, replacing them and/or their neighbors with half or quart of bit, or selecting an other slice (which might give us a better pavement).
 
