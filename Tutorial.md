@@ -2,7 +2,7 @@
 
 This is an example showing how to use MeshIneBits. All other informations are in [User Guide](User-Guide).
 
-There are basically 5 steps which you can realise with a 3D model (.stl) in MeshIneBits:
+Using MeshIneBits in order to create a paving list from an 3D model (.stl) is a 5 steps process :
 
 1. **Import**
 1. **Slice**
