@@ -30,8 +30,7 @@ Once valid files will be imported (the status bar indicates _Ready to slice Blob
 
 Click on _![](images/gears.png) Slice model_.
 
-It will take time to slice the imported model into a pile of slices. The greater the model, the longer the spent time.
-
+It will take time to slice the imported model into a pile of slices. That time will grow with model size.
 ![Tutorial Slice](images/tutorial-slice.png)
 
 With the slider bar on the right, you can see all the slices, one at a time.
