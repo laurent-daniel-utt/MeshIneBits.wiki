@@ -32,7 +32,7 @@ The slicing process will divide the 3D model into a pile of slices. It will use 
 
 Click on _![](images/gears.png) Slice model_.
 
-It will take time to slice the imported model into a pile of slices. That time will grow with model size.
+It will take time to slice the imported model into a pile of slices. That time will grow with model size. During slincing a progression bar appears at the bottom right.
 ![Tutorial Slice](images/tutorial-slice.png)
 
 With the slider bar on the right, you can see all the slices, one at a time.
