@@ -1,5 +1,5 @@
 # User Guide
-Version 0.2
+Version 0.4
 
 ![MeshIneBits banner](images/MeshIneBits.png)
 
@@ -7,104 +7,96 @@ Version 0.2
 
 _**Requirements:**_ Java 1.8+
 
-In order to launch MeshIneBits, please double-click the file **MeshIneBits.jar**, or _Right click > Open_. The front window will resemble this (its menu may vary between different versions):
+In order to launch MeshIneBits, please double-click the file **MeshIneBits-vX.Y.Z.jar**, or _Right click > Open_. The front window will resemble this (its menu may vary between different versions):
 
 ![MeshIneBits interface](images/Interface.png)
 
 ## Terminology
 Term | Meaning in MeshIneBits
 --- | ---
-Bit | A unit to build the model. Currently, it is a parallelepiped.
-Bit2D | A flat geometry to fill the slice. 
-Bit3D | A set of Bit2D to fill the layer.
-Cut paths | A path to follow in order to cut  away the bit's unneccessary part.
-Irregular bit | A bit which does not have enough surface area for the lift point, therefore will not be produceable since not moveable.
-Layer | A group of slices. A layer may have more than one slice, but has only **one** slice as its 2D representation and also as it is used as a base to build up its 3D geometry.
-Lift point | A circle where the suction cup will pick up the bit.
-Model | A STL(StereoLithography) file imported.
-Optimize | Same as resolve. 
-Pave | Fill the bit into the slice, following the pattern.
-Pattern | The law that will be followed to spacially assemble the bits in ordre to fill a layerand consequently the algorithm to do so.
-Resolve | Eliminate the irregular bit by using a strategy consisiting in replacing it or an other with either a half or a quarter of bit, and/or reorganizing the surrounding ones.
-Slice | The 2D projection of model onto a horizontal plane at an altitude.
-Suction cup diameter | Diameter of lift point.
-Template | the template is actually a file where we would record a Patern. It is in our intention a crude way to make MeshIneBits modular with a "kind of" rustic plug-in system.
+Mesh | A project, included **Model**, **Layer**s, **Bit**s, etc.
+Model | A STL (StereoLithography) model imported into **Mesh**. Served as skeleton to fill **Bit**s in layer by layer.
+Slice (n) | The 2D projection of **Model** onto a horizontal plane at an altitude fixed.
+Layer | A horizontal cut of **Model**, construct from a **Slice**. We need to fill **Bit**s into it.
+Bit | A parallelepiped (in wood). Principal unit to build the **Mesh**. Later, when we say **Bit**, we usually reference to its 2D representation (**Bit2D**)
+Bit2D | A 2D presentation of **Bit**. Used to indicate how we can fill a **Layer**. 
+Bit3D | 3D construction of **Bit2D**.
+Lift point | A circle where the suction cup will pick up the **Bit**.
+Suction cup diameter | Diameter of suction cup. Also diameter of **Lift Point**.
+Irregular bit | A **Bit** which does not have enough surface area for the **Lift Point**, therefore can not be produce.
+Cut paths | The path to cut away the bit's unneccessary part.
+Template/Pattern | Algorithm to automatically fill a **Layer**.
+Slice (v)| Divide the **Model** into multiple empty **Layer**. 
+Pave | Fill the **Bit** into the **Layer**, following the chosen **Pattern**.
+Optimize | Eliminate the **Irregular Bit** by using a strategy consisiting in replacing it or an other with either a half or a quarter of bit, and/or reorganizing the surrounding ones.
+Export XML | Export the printing instructions.
 
 ## Interface
 
 ![MeshIneBits interface explained](images/InterfaceExplained.png)
 
-### Menu
-It has a main menu button and different tabs.
+### Menu bar
+Contains several vital fonctionalities.
 
-![Menu](images/menu.png)
+![Menu](images/MenuBar.png)
 
-#### Main Menu
+#### File
 
-* _![](images/file-o.png) Open Model_: Open a stl file.
-* _![](images/times.png) Close Part_: Close the current file.
-* _![](images/conf-o.png) Load pattern configuration_: Load customized preferences for a specific pattern.
-* _![](images/conf-save.png) Save pattern configuration_: Store customized preferences of a specific pattern.
-* _![](images/file-code-o.png) Export XML_: Export the result as XML file.
-* _![](images/info-circle.png) About_: Informations about MeshIneBits and help.
+* _<img src="images/mesh-new.png" width=20> New Mesh_: Import a STL file to create new Mesh.
+* _<img src="images/mesh-open.png" width=20> Open Mesh_: Reopen a project.
+* _<img src="images/mesh-save.png" width=20> Save Mesh_: Save the current project.
+* _<img src="images/gears.png" width=20> Configuration_: Configurate printer, impression and workspace.
+* _Exit_: Close the window.
 
-#### Slicer
+#### Help
+* _<img src="images/manual.png" width=20> Manual_: Help file.
+* _<img src="images/info-circle.png" width=20> About_: Informations about MeshIneBits.
 
-![Slicer Tab](images/slicer.png)
+### Toolbar
+Contains all important fonctionalities. Each button have different tooltip text, indicating its role. Some of them have key shortcuts.
 
-Options of slicer. This is the first operation to do, before **paving** the model by standard bits.
+#### The horizontal toolbar groups up what we need for the whole Mesh.
 
-![Slicer options](images/slicer-options.png)
+![Toolbar Mesh](images/toolbar-1.png)
 
-_**Attention**_: _Slice height_ is different from _bit height_. (And _Slice height_ must be smaller than _bit height_ in order to have 1 slice per bit)
+* _<img src="images/mesh-new.png" width=20> New Mesh_: Import a STL file to create new Mesh.
+* _<img src="images/mesh-open.png" width=20> Open Mesh_: Reopen a project.
+* _<img src="images/mesh-save.png" width=20> Save Mesh_: Save the current project.
+* _<img src="images/mesh-slice.png" width=20> Slice Mesh_: Slice the current Mesh.
+* _<img src="images/mesh-pave.png" width=20> Pave Mesh_: Pave the whole current Mesh with a Pattern.
+* _<img src="images/mesh-optimize.png" width=20> Optimize Mesh_: Automatically optimize the whole current Mesh.
+* _<img src="images/mesh-schedule.png" width=20> Schedule Mesh_: Schedule printing instructions.
+* _<img src="images/xml-export.png" width=20> Export XML_: Exporting printing instructions.
+* _<img src="images/gears.png" width=20> Configuration_: Configurate printer, impression and workspace.
+* _<img src="images/view-3D.png" width=20> 3D View_: Open a 3D view window for both Model and Bits.
+* _<img src="images/layer-border-toggle.png" width=20> Show/Hide layer border_
+* _<img src="images/bit-irregular-toggle.png" width=20> Show/Hide Irregular Bits_
+* _<img src="images/bit-cutpath-toggle.png" width=20> Show/Hide Cut Paths_
+* _<img src="images/bit-liftpoint-toggle.png" width=20> Show/Hide Lift Points_
+* _<img src="images/layer-below.png" width=20> Show/Hide Previous Layer_
 
-In MeshIneBits, each slice stands for a posibility of paving bits into a layer. In case that we cannot resolve all irregular bits, we can change _Selected slice_ in **Review** tab.
+#### The vertical toolbar groups up what we need for a Layer
 
-#### Template
+![Toolbar Layer](images/toolbar-2.png)
 
-![Template Tab](images/template.png)
-
-Options of paving. As soon as the model is sliced, we can pave bits into it. You can modify as you wish (or you can let them as default). Then, click _Generate layers_ to start the main task of MeshIneBits.
-
-* _Bits options_: Adjust the size of bit.
-* _Pattern_: choose a pattern.
-    * ~~External pattern can be loaded via _More_~~(not yet implemented)
-    * Hovering mouse over chosen pattern's name to get an idea about what it is and how to use it.
-    * Consult the [Patterns page](Patterns) to get the details.
-* _Template options_: Configuring parameters of that pattern.
-    * Each pattern will have its own set of parameters.
-    * You can save or load your prefered configuration via: ![Main Menu](images/bars.png) > _Load/Save pattern configuration_.
-    * **Note**: Loaded parameters not recognized by the current pattern will be discarded.
-    * Parameter's value can accept real number or a set of real numbers. (Depending on pattern)
-* _Compute_: Balancing some last parameters of whole object.
-
-**Note**: you can get explanation of each parameter by hovering your mouse over its name.
-
-#### Review
-
-![Review Tab](images/review.png)
-
-Revision of bits filling the model. You can modify the distribution and fix the _irregular bits_ manually or automatically.
-
-This tab is accessible if and only if the model is paved (by _Generate layers_ of **Template** tab).
-
-* _Display options_: Toggle supplementary informations about the current pavement.
-* _Selected slice_: Each layer contains a certain number of slices. The selected slice is calculated by default from _Default slice to select_ of _Compute_ in **Template** tab.
-* _Replace bit_: Choose a bit in **View** then apply one of these options:
-    * ![](images/cut-length.png): Cut half of width, keep the length.
-    * ![](images/cut-width.png): Cut half of length, keep the width.
-    * ![](images/cut-quart.png): Cut half of length and half of width.
-    * ![](images/delete-bit.png): Remove the bit.
-    * ![](images/full-bit.png): Restore the full bit. (Not effective if applying after removing)
-* _Auto-optimizing bits' distribution_: Automtically try to resolve the irregular bits (colored by red if _Show irregular bits_ is toggled on). Result depends on algorithm implemented in pattern.
+* _<img src="images/layer-pave.png" width=20> Pave Layer_: Apply a Pattern (maybe different from global choice) for the current Layer.
+* _<img src="images/layer-region.png" width=20> Pave Region_: Apply a Pattern (maybe different from global and layer choice) for certain selected region on the current Layer.
+* _<img src="images/layer-fill.png" width=20> Fill_: Apply a Pattern (maybe different from global and layer choice) for the left space on the current Layer.
+* _<img src="images/layer-optimize.png" width=20> Optimize Layer_: Run the implemented algorithm in the chosen Pattern (of this Layer) in order to automatically optimize the current Layer.
+* _<img src="images/bit-new.png" width=20> New Bit_: Add new Bit into current Layer.
+* _<img src="images/bit-half-length.png" width=20> Half Length_: Replace selected bits with new bits whose length is half of normal.
+* _<img src="images/bit-half-width.png" width=20> Half Width_: Replace selected bits with new bits whose width is half of normal.
+* _<img src="images/bit-quart.png" width=20> Bit Quart_: Replace selected bits with new bits whose width and length are half of normal.
+* _<img src="images/bit-delete.png" width=20> Delete Bit_: Remove selected bits.
+* _<img src="images/bit-restore.png" width=20> Restore Bit_: Replace selected bits with new bits whose width and length are normal.
 
 ### View
 
 ![View part](images/view.png)
 
-The view show us the result of slicing and pavement of each layer in 2D. 3D view is currently in development. You can experience it with the lastest build.
+The view show us the result of slicing and pavement of each layer in 2D.
 
-The zoomer allows 5x larger maxium. You can zoom in/out with the bottom slide bar or by rolling the middle mouse button.
+You can zoom in/out with the bottom slide bar or by rolling the middle mouse button.
 
 Click and drag the figure to move around.
 
@@ -114,6 +106,8 @@ _**Control bits after paving**_: Clicking on a bit will call up 4 arrows on its 
 
 **Note**: If the bit is moved out of border of layer (slice), it will be removed _permanently_.
 
+When adding new bits, you can rotate the prevision of bit (to choose new angle) with CTRL + scrolling mouse.
+
 ### Status bar
 
-Display what MeshIneBits is doing and its progress.
+Display what MeshIneBits is doing and its progress. Sometimes it shows errors encountered.
