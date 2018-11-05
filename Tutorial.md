@@ -33,6 +33,7 @@ Click on <img src="images/mesh-slice.png" width=20> or _Alt + S_.
 
 It will take time to slice the imported model into a pile of empty layer. The greater the model, the longer the spent time.
 
+It will take time to slice the imported model into a pile of slices. That time will grow with model size. During slicing a progression bar appears at the bottom right.
 ![Tutorial Slice](images/tutorial-slice.png)
 
 With the slider bar on the right, you can see all the slices, one at a time.
@@ -85,13 +86,13 @@ The resolution process is all about moving bits around, replacing them and/or th
 
 ### Automated resolution
 
-Some patterns implement its own algorithm of optimizing, which will try to resolve bits automatically.
+Some patterns implement their own optimisation algorithm , which will try to resolve bits automatically.
 
 _Improved Brick Pattern_ is one of them, although not 100% working. Try it with _Optimize Layer_ <img src="images/layer-optimize.png" width=20> (_Alt + Shift + O_ for the current layer) or _Optimize Mesh_ <img src="images/mesh-optimize.png" width=20> (_Alt + O_ for the whole Mesh).
 
 ### Manual resolution
 
-**How to move a bit**: Click on a bit. Its surround will change into blue and have 4 arrows permitting push it in 4 corresponding directions by a predefined distance (usually, a half of width or length).
+**How to move a bit**: Click on a bit. Its surround will change into blue and have 4 arrows allowing it to be moved toward 4 corresponding directions by a predefined distance (usually, a half of width or length).
 
 ![Moving Bit](images/moving-bit.png)
 
